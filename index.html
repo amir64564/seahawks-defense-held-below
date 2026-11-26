@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seahawks 2026 Defense: Held Below Average</title>
+<style>
+:root{--navy:#002244;--green:#69be28;--gray:#a5acaf;--bg:#06111d;--card:#0c1c2e;--txt:#e8eef3;--red:#e5534b;--gold:#e3b341}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt)}
+header{padding:28px 20px 10px;max-width:1100px;margin:auto}h1{margin:0;font-size:28px}h1 b{color:var(--green)}
+.sub{color:var(--gray)}main{max-width:1100px;margin:auto;padding:0 20px 40px}
+section{background:var(--card);border:1px solid #17304a;border-radius:12px;padding:18px;margin:16px 0}
+h2{margin:0 0 4px;font-size:19px}.note{color:var(--gray);font-size:13px;margin:0 0 12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.tile{background:#0a2238;border-radius:10px;padding:12px}.tile .v{font-size:26px;font-weight:700;color:var(--green)}.tile .l{font-size:12px;color:var(--gray)}
+svg text{fill:var(--txt);font-size:12px}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:6px 8px;border-bottom:1px solid #17304a;text-align:right}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th{cursor:pointer;color:var(--gray);user-select:none}th:hover{color:var(--green)}
+tr.sel{background:#123456}button,select{background:#0a2238;color:var(--txt);border:1px solid #2a4a6a;border-radius:6px;padding:5px 9px;font:inherit;cursor:pointer}
+button.on{background:var(--green);color:#001;border-color:var(--green)}.legend span{display:inline-block;margin-right:12px;font-size:12px}.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+#drivelist{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chip{padding:3px 8px;border-radius:12px;font-size:12px;color:#001}
+footer{max-width:1100px;margin:auto;padding:0 20px 30px;color:var(--gray);font-size:12px}a{color:var(--green)}
+</style></head><body>
+<header><h1>The 2026 Seahawks defense: <b>held below average</b></h1>
+<div class="sub">Every opponent, measured against itself. How many points did each offense score on Seattle compared with what it scores against everyone else? Plus every opponent drive, and who made the plays. <span id="gen"></span></div></header>
+<main>
+<section><h2>Season at a glance</h2><p class="note">Regular season games played so far (the bye and future games are excluded).</p><div class="tiles" id="tiles"></div></section>
+<section><h2>Points allowed vs. the opponent's usual output</h2>
+<p class="note">Gray dot = the opponent's average points per game in its <i>other</i> 2026 games (Seattle games removed). Colored dot = points it scored on Seattle. Green means Seattle held it below its norm, red means above. Click a row to open that game's drives below.</p>
+<svg id="dumb" width="100%" viewBox="0 0 1000 420"></svg></section>
+<section><h2>How opponent drives ended</h2><p class="note">Every opponent possession, game by game (source: ESPN drive charts). Click a bar, or a row above, to list that game's drives in order.</p>
+<div class="legend" id="legend"></div><svg id="drv" width="100%" viewBox="0 0 1000 300"></svg><div id="drivetitle" class="note"></div><div id="drivelist"></div></section>
+<section><h2>Game log (opponent offense)</h2><p class="note">Click a header to sort. Yards, sacks and turnovers are the opponent's numbers from the ESPN box score.</p><div style="overflow:auto"><table id="gl"></table></div></section>
+<section><h2>Who made the plays</h2><p class="note">Seattle defenders, totals summed from each game's ESPN box score. <select id="metric"></select></p><svg id="pl" width="100%" viewBox="0 0 1000 380"></svg></section>
+</main>
+<footer>Data: ESPN public NFL JSON (site.api.espn.com: team schedules, game summaries with box scores and drive charts), pulled by <code>fetch_data.py</code> in the repo. "Opponent average" uses only that team's completed 2026 regular-season games against teams other than Seattle. Not affiliated with the Seahawks, the NFL or ESPN. Built for poidh bounty #1569 by Amir (amir64564), with help from an AI agent. Open source: <a href="https://github.com/amir64564/seahawks-defense-held-below">github.com/amir64564/seahawks-defense-held-below</a>.</footer>
+<script>
+const C={Punt:'#5b7a99',Touchdown:'#e5534b','Field Goal':'#e3b341',Turnover:'#69be28',Downs:'#3fb9a6','Missed FG':'#9d7cd8',Other:'#55606b'};
+const cat=r=>/Touchdown/.test(r)?'Touchdown':r=='Field Goal'?'Field Goal':r=='Punt'?'Punt':/Interception|Fumble/.test(r)?'Turnover':/Downs/.test(r)?'Downs':/Missed FG|Blocked/.test(r)?'Missed FG':'Other';
+const ns='http://www.w3.org/2000/svg';function el(t,a,p,txt){const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p&&p.appendChild(e);return e}
+let D,sel=null;
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;document.getElementById('gen').textContent='Data through '+d.games[d.games.length-1].date+'.';tiles();dumb();drv();table('week',1);players();});
+function tiles(){const g=D.games,n=g.length,sum=k=>g.reduce((a,x)=>a+x[k],0);
+ const pa=sum('allowed')/n,adj=g.reduce((a,x)=>a+(x.oppAvgOther-x.allowed),0)/n,below=g.filter(x=>x.allowed<x.oppAvgOther).length;
+ const dr=g.flatMap(x=>x.drives).filter(x=>!/End of (Half|Game)/.test(x.result)),sc=dr.filter(x=>['Touchdown','Field Goal'].includes(cat(x.result))).length,
+ th=g.map(x=>x.third.split('-').map(Number)),t3=th.reduce((a,x)=>a+x[0],0)/th.reduce((a,x)=>a+x[1],0);
+ const w=g.filter(x=>x.sea>x.allowed).length;
+ const T=[[w+'-'+(n-w),'record'],[pa.toFixed(1),'points allowed / game'],[(adj>0?'-':'+')+Math.abs(adj).toFixed(1),'points vs. opponents\' usual average'],[below+' of '+n,'opponents held below their average'],[(sum('yards')/n).toFixed(0),'yards allowed / game'],[sum('sacks'),'sacks'],[sum('turnovers'),'takeaways'],[(100*sc/dr.length).toFixed(0)+'%','opponent drives that scored ('+sc+'/'+dr.length+')'],[(100*t3).toFixed(0)+'%','opponent 3rd-down conversion']];
+ document.getElementById('tiles').innerHTML=T.map(t=>`<div class="tile"><div class="v">${t[0]}</div><div class="l">${t[1]}</div></div>`).join('')}
+function dumb(){const s=document.getElementById('dumb');s.innerHTML='';const g=D.games,L=170,R=960,x=v=>L+(R-L)*v/40,rh=36;
+ for(let v=0;v<=40;v+=10){el('line',{x1:x(v),x2:x(v),y1:20,y2:30+g.length*rh,stroke:'#17304a'},s);el('text',{x:x(v),y:14,'text-anchor':'middle'},s,v+' pts')}
+ g.forEach((d,i)=>{const y=40+i*rh,gr=el('g',{style:'cursor:pointer'},s);gr.onclick=()=>pick(i);
+  el('rect',{x:0,y:y-16,width:1000,height:rh-4,fill:sel===i?'#123456':'transparent'},gr);
+  el('text',{x:8,y:y+4},gr,`Wk ${d.week} ${d.home?'vs':'@'} ${d.opp}  ${d.sea}-${d.allowed}`);
+  const good=d.allowed<d.oppAvgOther,col=good?'#69be28':'#e5534b';
+  el('line',{x1:x(d.oppAvgOther),x2:x(d.allowed),y1:y,y2:y,stroke:col,'stroke-width':4,opacity:.6},gr);
+  el('circle',{cx:x(d.oppAvgOther),cy:y,r:7,fill:'#a5acaf'},gr);el('circle',{cx:x(d.allowed),cy:y,r:8,fill:col},gr);
+  const diff=d.allowed-d.oppAvgOther;el('text',{x:Math.max(x(d.allowed),x(d.oppAvgOther))+14,y:y+4,fill:col},gr,(diff>0?'+':'')+diff.toFixed(1));
+  el('title',{},gr,`${d.oppName}: ${d.allowed} on Seattle, ${d.oppAvgOther} avg in ${d.oppGamesOther} other games`)});}
+function drv(){const s=document.getElementById('drv');s.innerHTML='';const g=D.games,bw=78,gap=(1000-40-g.length*bw)/(g.length-1),max=14,h=230;
+ document.getElementById('legend').innerHTML=Object.keys(C).map(k=>`<span><i style="background:${C[k]}"></i>${k}</span>`).join('');
+ g.forEach((d,i)=>{const x0=20+i*(bw+gap);let y=20+h;const gr=el('g',{style:'cursor:pointer',opacity:sel===null||sel===i?1:.45},s);gr.onclick=()=>pick(i);
+  const cnt={};d.drives.forEach(r=>{const c=cat(r.result);cnt[c]=(cnt[c]||0)+1});
+  Object.keys(C).forEach(k=>{if(!cnt[k])return;const hh=h*cnt[k]/max;y-=hh;el('rect',{x:x0,y:y,width:bw,height:hh-1,fill:C[k]},gr);if(hh>14)el('text',{x:x0+bw/2,y:y+hh/2+4,'text-anchor':'middle',fill:'#001'},gr,cnt[k])});
+  el('text',{x:x0+bw/2,y:h+40,'text-anchor':'middle'},gr,'Wk'+d.week+' '+d.opp)});}
+function pick(i){sel=i;dumb();drv();const d=D.games[i];
+ document.getElementById('drivetitle').innerHTML=`Week ${d.week}, ${d.home?'vs':'at'} ${d.oppName}, ${d.date}: Seattle ${d.sea}, ${d.opp} ${d.allowed}. ${d.drives.length} ${d.opp} drives in order. <a href="${d.espn}" target="_blank">ESPN game page</a>`;
+ document.getElementById('drivelist').innerHTML=d.drives.map((r,j)=>`<span class="chip" style="background:${C[cat(r.result)]}" title="${r.plays} plays, ${r.yards} yds">${j+1}. ${r.result} (${r.yards} yds)</span>`).join('');
+ document.querySelectorAll('#gl tr').forEach(tr=>tr.classList.toggle('sel',tr.dataset.i==i));document.getElementById('drv').scrollIntoView({behavior:'smooth',block:'center'})}
+const COLS=[['week','Wk'],['opp','Opp'],['allowed','Pts'],['oppAvgOther','Opp avg'],['yards','Yds'],['passYds','Pass'],['rushYds','Rush'],['ypp','Yds/play'],['third','3rd dn'],['redZone','Red zone'],['sacks','Sacks'],['turnovers','TO']];
+function table(k,dir){const t=document.getElementById('gl'),rows=D.games.map((g,i)=>({...g,i})).sort((a,b)=>(typeof a[k]=='string'?a[k].localeCompare(b[k]):a[k]-b[k])*dir);
+ t.innerHTML='<tr>'+COLS.map(c=>`<th data-k="${c[0]}">${c[1]}${c[0]==k?(dir>0?' ▲':' ▼'):''}</th>`).join('')+'</tr>'+rows.map(r=>`<tr data-i="${r.i}" class="${sel===r.i?'sel':''}" style="cursor:pointer">`+COLS.map(c=>`<td>${c[0]=='opp'?(r.home?'vs ':'@ ')+r.opp:r[c[0]]}</td>`).join('')+'</tr>').join('');
+ t.querySelectorAll('th').forEach(th=>th.onclick=()=>table(th.dataset.k,th.dataset.k==k?-dir:-1));t.querySelectorAll('tr[data-i]').forEach(tr=>tr.onclick=()=>pick(+tr.dataset.i))}
+const M=[['tackles','Total tackles'],['solo','Solo tackles'],['sacks','Sacks'],['tfl','Tackles for loss'],['qbh','QB hits'],['pd','Passes defended'],['int','Interceptions']];
+function players(){const m=document.getElementById('metric');m.innerHTML=M.map(x=>`<option value="${x[0]}">${x[1]}</option>`).join('');m.onchange=drawP;drawP()}
+function drawP(){const k=document.getElementById('metric').value,s=document.getElementById('pl');s.innerHTML='';const p=D.players.filter(x=>x[k]>0).sort((a,b)=>b[k]-a[k]).slice(0,12);
+ if(!p.length)return;const max=p[0][k];p.forEach((r,i)=>{const y=10+i*30;el('text',{x:190,y:y+16,'text-anchor':'end'},s,r.name);
+ el('rect',{x:200,y:y+2,width:Math.max(2,700*r[k]/max),height:20,rx:3,fill:i==0?'#69be28':'#2f6f9f'},s);el('text',{x:208+700*r[k]/max,y:y+16},s,r[k]+'  ('+r.games+' g)')})}
+</script></body></html>

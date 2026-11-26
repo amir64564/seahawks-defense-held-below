@@ -1,0 +1,1268 @@
+{
+ "generated": "2026-11-26 09:45 UTC",
+ "source": "ESPN public NFL JSON (site.api.espn.com): team schedules, game summaries (boxscore + drives)",
+ "games": [
+  {
+   "week": 1,
+   "date": "2026-09-10",
+   "opp": "NE",
+   "oppName": "New England Patriots",
+   "home": true,
+   "sea": 13.0,
+   "allowed": 10.0,
+   "oppAvgOther": 23.4,
+   "oppGamesOther": 9,
+   "yards": 277,
+   "passYds": 168,
+   "rushYds": 109,
+   "plays": 67,
+   "ypp": 4.1,
+   "third": "5-16",
+   "redZone": "1-2",
+   "sacks": 3,
+   "turnovers": 3,
+   "drives": [
+    {
+     "result": "Punt",
+     "yards": 37,
+     "plays": 8
+    },
+    {
+     "result": "Punt",
+     "yards": 20,
+     "plays": 5
+    },
+    {
+     "result": "Touchdown",
+     "yards": 77,
+     "plays": 10
+    },
+    {
+     "result": "Punt",
+     "yards": 45,
+     "plays": 8
+    },
+    {
+     "result": "Field Goal",
+     "yards": 39,
+     "plays": 8
+    },
+    {
+     "result": "Punt",
+     "yards": 0,
+     "plays": 3
+    },
+    {
+     "result": "Interception",
+     "yards": 23,
+     "plays": 6
+    },
+    {
+     "result": "Interception",
+     "yards": 8,
+     "plays": 5
+    },
+    {
+     "result": "Interception",
+     "yards": 57,
+     "plays": 15
+    }
+   ],
+   "espn": "https://www.espn.com/nfl/game/_/gameId/401872656"
+  },
+  {
+   "week": 2,
+   "date": "2026-09-20",
+   "opp": "ARI",
+   "oppName": "Arizona Cardinals",
+   "home": false,
+   "sea": 31.0,
+   "allowed": 7.0,
+   "oppAvgOther": 20.1,
+   "oppGamesOther": 9,
+   "yards": 151,
+   "passYds": 81,
+   "rushYds": 70,
+   "plays": 47,
+   "ypp": 3.2,
+   "third": "3-12",
+   "redZone": "1-1",
+   "sacks": 2,
+   "turnovers": 1,
+   "drives": [
+    {
+     "result": "Punt",
+     "yards": 8,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 8,
+     "plays": 6
+    },
+    {
+     "result": "Touchdown",
+     "yards": 61,
+     "plays": 12
+    },
+    {
+     "result": "Punt",
+     "yards": 6,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 8,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 32,
+     "plays": 6
+    },
+    {
+     "result": "Interception",
+     "yards": 3,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 16,
+     "plays": 6
+    },
+    {
+     "result": "Punt",
+     "yards": 1,
+     "plays": 3
+    },
+    {
+     "result": "End of Game",
+     "yards": 24,
+     "plays": 2
+    }
+   ],
+   "espn": "https://www.espn.com/nfl/game/_/gameId/401872943"
+  },
+  {
+   "week": 3,
+   "date": "2026-09-27",
+   "opp": "WSH",
+   "oppName": "Washington Commanders",
+   "home": false,
+   "sea": 31.0,
+   "allowed": 33.0,
+   "oppAvgOther": 20.6,
+   "oppGamesOther": 9,
+   "yards": 258,
+   "passYds": 176,
+   "rushYds": 82,
+   "plays": 65,
+   "ypp": 4.0,
+   "third": "3-13",
+   "redZone": "2-3",
+   "sacks": 2,
+   "turnovers": 0,
+   "drives": [
+    {
+     "result": "Punt",
+     "yards": 6,
+     "plays": 3
+    },
+    {
+     "result": "Touchdown",
+     "yards": 21,
+     "plays": 4
+    },
+    {
+     "result": "Punt",
+     "yards": 21,
+     "plays": 7
+    },
+    {
+     "result": "Punt",
+     "yards": -1,
+     "plays": 3
+    },
+    {
+     "result": "Touchdown",
+     "yards": 60,
+     "plays": 8
+    },
+    {
+     "result": "Punt",
+     "yards": 0,
+     "plays": 3
+    },
+    {
+     "result": "Field Goal",
+     "yards": 26,
+     "plays": 5
+    },
+    {
+     "result": "Punt",
+     "yards": 8,
+     "plays": 3
+    },
+    {
+     "result": "Touchdown",
+     "yards": 43,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 5,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 6,
+     "plays": 5
+    },
+    {
+     "result": "Field Goal",
+     "yards": 42,
+     "plays": 12
+    },
+    {
+     "result": "End of Game",
+     "yards": 30,
+     "plays": 8
+    }
+   ],
+   "espn": "https://www.espn.com/nfl/game/_/gameId/401872955"
+  },
+  {
+   "week": 4,
+   "date": "2026-10-04",
+   "opp": "LAC",
+   "oppName": "Los Angeles Chargers",
+   "home": true,
+   "sea": 30.0,
+   "allowed": 23.0,
+   "oppAvgOther": 16.1,
+   "oppGamesOther": 9,
+   "yards": 301,
+   "passYds": 154,
+   "rushYds": 147,
+   "plays": 68,
+   "ypp": 4.4,
+   "third": "5-15",
+   "redZone": "2-3",
+   "sacks": 4,
+   "turnovers": 4,
+   "drives": [
+    {
+     "result": "Interception",
+     "yards": 0,
+     "plays": 1
+    },
+    {
+     "result": "Field Goal",
+     "yards": 30,
+     "plays": 8
+    },
+    {
+     "result": "Punt",
+     "yards": 7,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 22,
+     "plays": 5
+    },
+    {
+     "result": "Punt",
+     "yards": -1,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 6,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": -9,
+     "plays": 3
+    },
+    {
+     "result": "Interception",
+     "yards": 2,
+     "plays": 2
+    },
+    {
+     "result": "Field Goal",
+     "yards": 45,
+     "plays": 5
+    },
+    {
+     "result": "Touchdown",
+     "yards": 81,
+     "plays": 11
+    },
+    {
+     "result": "Touchdown",
+     "yards": 85,
+     "plays": 16
+    },
+    {
+     "result": "Field Goal",
+     "yards": 74,
+     "plays": 8
+    },
+    {
+     "result": "Fumble",
+     "yards": 9,
+     "plays": 3
+    }
+   ],
+   "espn": "https://www.espn.com/nfl/game/_/gameId/401872977"
+  },
+  {
+   "week": 5,
+   "date": "2026-10-11",
+   "opp": "SF",
+   "oppName": "San Francisco 49ers",
+   "home": true,
+   "sea": 29.0,
+   "allowed": 32.0,
+   "oppAvgOther": 31.6,
+   "oppGamesOther": 9,
+   "yards": 269,
+   "passYds": 175,
+   "rushYds": 94,
+   "plays": 56,
+   "ypp": 4.8,
+   "third": "4-12",
+   "redZone": "3-3",
+   "sacks": 3,
+   "turnovers": 3,
+   "drives": [
+    {
+     "result": "Punt",
+     "yards": 9,
+     "plays": 3
+    },
+    {
+     "result": "Touchdown",
+     "yards": 18,
+     "plays": 4
+    },
+    {
+     "result": "Punt",
+     "yards": 4,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 5,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 21,
+     "plays": 8
+    },
+    {
+     "result": "Touchdown",
+     "yards": 11,
+     "plays": 1
+    },
+    {
+     "result": "Punt",
+     "yards": 19,
+     "plays": 5
+    },
+    {
+     "result": "Missed FG",
+     "yards": 5,
+     "plays": 4
+    },
+    {
+     "result": "Interception",
+     "yards": 3,
+     "plays": 3
+    },
+    {
+     "result": "Fumble",
+     "yards": 13,
+     "plays": 2
+    },
+    {
+     "result": "Touchdown",
+     "yards": 74,
+     "plays": 12
+    },
+    {
+     "result": "Field Goal",
+     "yards": 43,
+     "plays": 8
+    },
+    {
+     "result": "End of Game",
+     "yards": -2,
+     "plays": 2
+    }
+   ],
+   "espn": "https://www.espn.com/nfl/game/_/gameId/401872992"
+  },
+  {
+   "week": 6,
+   "date": "2026-10-16",
+   "opp": "DEN",
+   "oppName": "Denver Broncos",
+   "home": false,
+   "sea": 14.0,
+   "allowed": 17.0,
+   "oppAvgOther": 24.3,
+   "oppGamesOther": 9,
+   "yards": 168,
+   "passYds": 94,
+   "rushYds": 74,
+   "plays": 57,
+   "ypp": 2.9,
+   "third": "3-14",
+   "redZone": "2-2",
+   "sacks": 2,
+   "turnovers": 0,
+   "drives": [
+    {
+     "result": "Punt",
+     "yards": 2,
+     "plays": 3
+    },
+    {
+     "result": "Touchdown",
+     "yards": 74,
+     "plays": 16
+    },
+    {
+     "result": "Touchdown",
+     "yards": 79,
+     "plays": 9
+    },
+    {
+     "result": "Punt",
+     "yards": 4,
+     "plays": 3
+    },
+    {
+     "result": "End of Half",
+     "yards": -5,
+     "plays": 1
+    },
+    {
+     "result": "Punt",
+     "yards": 9,
+     "plays": 4
+    },
+    {
+     "result": "Punt",
+     "yards": 4,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 3,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 18,
+     "plays": 5
+    },
+    {
+     "result": "Punt",
+     "yards": -10,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 2,
+     "plays": 3
+    },
+    {
+     "result": "End of Half",
+     "yards": -1,
+     "plays": 1
+    },
+    {
+     "result": "Field Goal",
+     "yards": 8,
+     "plays": 4
+    }
+   ],
+   "espn": "https://www.espn.com/nfl/game/_/gameId/401872995"
+  },
+  {
+   "week": 7,
+   "date": "2026-10-26",
+   "opp": "KC",
+   "oppName": "Kansas City Chiefs",
+   "home": true,
+   "sea": 20.0,
+   "allowed": 3.0,
+   "oppAvgOther": 29.8,
+   "oppGamesOther": 9,
+   "yards": 213,
+   "passYds": 163,
+   "rushYds": 50,
+   "plays": 50,
+   "ypp": 4.3,
+   "third": "3-11",
+   "redZone": "0-0",
+   "sacks": 1,
+   "turnovers": 1,
+   "drives": [
+    {
+     "result": "Punt",
+     "yards": 22,
+     "plays": 5
+    },
+    {
+     "result": "Punt",
+     "yards": 48,
+     "plays": 9
+    },
+    {
+     "result": "Interception",
+     "yards": 12,
+     "plays": 6
+    },
+    {
+     "result": "Punt",
+     "yards": 5,
+     "plays": 3
+    },
+    {
+     "result": "Missed FG",
+     "yards": 4,
+     "plays": 2
+    },
+    {
+     "result": "Field Goal",
+     "yards": 44,
+     "plays": 13
+    },
+    {
+     "result": "Missed FG",
+     "yards": 60,
+     "plays": 11
+    },
+    {
+     "result": "Downs",
+     "yards": 3,
+     "plays": 4
+    }
+   ],
+   "espn": "https://www.espn.com/nfl/game/_/gameId/401873022"
+  },
+  {
+   "week": 8,
+   "date": "2026-11-03",
+   "opp": "CHI",
+   "oppName": "Chicago Bears",
+   "home": true,
+   "sea": 17.0,
+   "allowed": 34.0,
+   "oppAvgOther": 25.3,
+   "oppGamesOther": 9,
+   "yards": 363,
+   "passYds": 237,
+   "rushYds": 126,
+   "plays": 70,
+   "ypp": 5.2,
+   "third": "7-15",
+   "redZone": "4-4",
+   "sacks": 1,
+   "turnovers": 1,
+   "drives": [
+    {
+     "result": "Touchdown",
+     "yards": 80,
+     "plays": 17
+    },
+    {
+     "result": "Punt",
+     "yards": 8,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 4,
+     "plays": 3
+    },
+    {
+     "result": "Field Goal",
+     "yards": 47,
+     "plays": 7
+    },
+    {
+     "result": "Field Goal",
+     "yards": 55,
+     "plays": 8
+    },
+    {
+     "result": "End of Half",
+     "yards": 9,
+     "plays": 4
+    },
+    {
+     "result": "Punt",
+     "yards": 8,
+     "plays": 3
+    },
+    {
+     "result": "Touchdown",
+     "yards": 69,
+     "plays": 10
+    },
+    {
+     "result": "Fumble",
+     "yards": -2,
+     "plays": 3
+    },
+    {
+     "result": "Touchdown",
+     "yards": 56,
+     "plays": 6
+    },
+    {
+     "result": "Touchdown",
+     "yards": 6,
+     "plays": 4
+    },
+    {
+     "result": "End of Game",
+     "yards": 11,
+     "plays": 4
+    }
+   ],
+   "espn": "https://www.espn.com/nfl/game/_/gameId/401873036"
+  },
+  {
+   "week": 9,
+   "date": "2026-11-08",
+   "opp": "ARI",
+   "oppName": "Arizona Cardinals",
+   "home": true,
+   "sea": 17.0,
+   "allowed": 3.0,
+   "oppAvgOther": 20.1,
+   "oppGamesOther": 9,
+   "yards": 198,
+   "passYds": 148,
+   "rushYds": 50,
+   "plays": 51,
+   "ypp": 3.9,
+   "third": "4-13",
+   "redZone": "0-2",
+   "sacks": 3,
+   "turnovers": 0,
+   "drives": [
+    {
+     "result": "Field Goal",
+     "yards": 89,
+     "plays": 10
+    },
+    {
+     "result": "Punt",
+     "yards": -3,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 4,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 30,
+     "plays": 6
+    },
+    {
+     "result": "Punt",
+     "yards": 1,
+     "plays": 3
+    },
+    {
+     "result": "End of Half",
+     "yards": -10,
+     "plays": 1
+    },
+    {
+     "result": "Punt",
+     "yards": 12,
+     "plays": 6
+    },
+    {
+     "result": "Punt",
+     "yards": 13,
+     "plays": 6
+    },
+    {
+     "result": "Downs",
+     "yards": 76,
+     "plays": 14
+    }
+   ],
+   "espn": "https://www.espn.com/nfl/game/_/gameId/401873048"
+  },
+  {
+   "week": 10,
+   "date": "2026-11-15",
+   "opp": "LV",
+   "oppName": "Las Vegas Raiders",
+   "home": false,
+   "sea": 21.0,
+   "allowed": 13.0,
+   "oppAvgOther": 26.2,
+   "oppGamesOther": 10,
+   "yards": 163,
+   "passYds": 98,
+   "rushYds": 65,
+   "plays": 59,
+   "ypp": 2.8,
+   "third": "7-17",
+   "redZone": "1-3",
+   "sacks": 6,
+   "turnovers": 0,
+   "drives": [
+    {
+     "result": "Touchdown",
+     "yards": 46,
+     "plays": 11
+    },
+    {
+     "result": "Field Goal",
+     "yards": 49,
+     "plays": 11
+    },
+    {
+     "result": "Punt",
+     "yards": 28,
+     "plays": 8
+    },
+    {
+     "result": "Punt",
+     "yards": 13,
+     "plays": 6
+    },
+    {
+     "result": "Punt",
+     "yards": -2,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": 1,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": -1,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": -11,
+     "plays": 3
+    },
+    {
+     "result": "Punt",
+     "yards": -4,
+     "plays": 3
+    },
+    {
+     "result": "Field Goal",
+     "yards": 44,
+     "plays": 10
+    }
+   ],
+   "espn": "https://www.espn.com/nfl/game/_/gameId/401873062"
+  }
+ ],
+ "players": [
+  {
+   "name": "Ernest Jones IV",
+   "pos": "",
+   "games": 10,
+   "tackles": 98,
+   "solo": 49,
+   "sacks": 3.0,
+   "tfl": 3,
+   "pd": 5,
+   "qbh": 2,
+   "int": 1
+  },
+  {
+   "name": "Devon Witherspoon",
+   "pos": "",
+   "games": 10,
+   "tackles": 60,
+   "solo": 38,
+   "sacks": 2.0,
+   "tfl": 7,
+   "pd": 3,
+   "qbh": 4,
+   "int": 0
+  },
+  {
+   "name": "Drake Thomas",
+   "pos": "",
+   "games": 8,
+   "tackles": 53,
+   "solo": 25,
+   "sacks": 1.0,
+   "tfl": 4,
+   "pd": 1,
+   "qbh": 2,
+   "int": 1
+  },
+  {
+   "name": "Julian Love",
+   "pos": "",
+   "games": 9,
+   "tackles": 43,
+   "solo": 29,
+   "sacks": 0.0,
+   "tfl": 2,
+   "pd": 7,
+   "qbh": 0,
+   "int": 2
+  },
+  {
+   "name": "Nick Emmanwori",
+   "pos": "",
+   "games": 9,
+   "tackles": 41,
+   "solo": 28,
+   "sacks": 2.0,
+   "tfl": 4,
+   "pd": 3,
+   "qbh": 9,
+   "int": 0
+  },
+  {
+   "name": "Josh Jobe",
+   "pos": "",
+   "games": 10,
+   "tackles": 39,
+   "solo": 31,
+   "sacks": 0.0,
+   "tfl": 3,
+   "pd": 2,
+   "qbh": 0,
+   "int": 1
+  },
+  {
+   "name": "Byron Murphy II",
+   "pos": "",
+   "games": 10,
+   "tackles": 36,
+   "solo": 16,
+   "sacks": 5.0,
+   "tfl": 8,
+   "pd": 0,
+   "qbh": 8,
+   "int": 0
+  },
+  {
+   "name": "Derick Hall",
+   "pos": "",
+   "games": 10,
+   "tackles": 27,
+   "solo": 16,
+   "sacks": 4.0,
+   "tfl": 9,
+   "pd": 0,
+   "qbh": 11,
+   "int": 0
+  },
+  {
+   "name": "DeMarcus Lawrence",
+   "pos": "",
+   "games": 10,
+   "tackles": 26,
+   "solo": 15,
+   "sacks": 2.0,
+   "tfl": 7,
+   "pd": 3,
+   "qbh": 10,
+   "int": 0
+  },
+  {
+   "name": "Leonard Williams",
+   "pos": "",
+   "games": 8,
+   "tackles": 25,
+   "solo": 17,
+   "sacks": 3.0,
+   "tfl": 7,
+   "pd": 1,
+   "qbh": 10,
+   "int": 0
+  },
+  {
+   "name": "Ty Okada",
+   "pos": "",
+   "games": 6,
+   "tackles": 23,
+   "solo": 11,
+   "sacks": 0.0,
+   "tfl": 1,
+   "pd": 2,
+   "qbh": 0,
+   "int": 1
+  },
+  {
+   "name": "Jarran Reed",
+   "pos": "",
+   "games": 9,
+   "tackles": 20,
+   "solo": 6,
+   "sacks": 1.0,
+   "tfl": 3,
+   "pd": 0,
+   "qbh": 5,
+   "int": 0
+  },
+  {
+   "name": "Tyrice Knight",
+   "pos": "",
+   "games": 4,
+   "tackles": 18,
+   "solo": 10,
+   "sacks": 0.0,
+   "tfl": 1,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Nehemiah Pritchett",
+   "pos": "",
+   "games": 9,
+   "tackles": 17,
+   "solo": 13,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 5,
+   "qbh": 0,
+   "int": 2
+  },
+  {
+   "name": "Uchenna Nwosu",
+   "pos": "",
+   "games": 7,
+   "tackles": 16,
+   "solo": 9,
+   "sacks": 1.0,
+   "tfl": 2,
+   "pd": 3,
+   "qbh": 3,
+   "int": 0
+  },
+  {
+   "name": "Rodney Thomas II",
+   "pos": "",
+   "games": 6,
+   "tackles": 15,
+   "solo": 9,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 3,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Mike Morris",
+   "pos": "",
+   "games": 6,
+   "tackles": 11,
+   "solo": 6,
+   "sacks": 1.0,
+   "tfl": 1,
+   "pd": 0,
+   "qbh": 2,
+   "int": 0
+  },
+  {
+   "name": "Rylie Mills",
+   "pos": "",
+   "games": 5,
+   "tackles": 10,
+   "solo": 4,
+   "sacks": 0.0,
+   "tfl": 1,
+   "pd": 0,
+   "qbh": 1,
+   "int": 0
+  },
+  {
+   "name": "Brady Russell",
+   "pos": "",
+   "games": 6,
+   "tackles": 9,
+   "solo": 4,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Patrick O'Connell",
+   "pos": "",
+   "games": 6,
+   "tackles": 9,
+   "solo": 3,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Dante Fowler Jr.",
+   "pos": "",
+   "games": 4,
+   "tackles": 6,
+   "solo": 5,
+   "sacks": 2.0,
+   "tfl": 2,
+   "pd": 0,
+   "qbh": 2,
+   "int": 0
+  },
+  {
+   "name": "Connor O'Toole",
+   "pos": "",
+   "games": 5,
+   "tackles": 5,
+   "solo": 1,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "AJ Finley",
+   "pos": "",
+   "games": 3,
+   "tackles": 5,
+   "solo": 3,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Avery Smith",
+   "pos": "",
+   "games": 3,
+   "tackles": 5,
+   "solo": 2,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Chazz Surratt",
+   "pos": "",
+   "games": 2,
+   "tackles": 4,
+   "solo": 3,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Eric Saubert",
+   "pos": "",
+   "games": 3,
+   "tackles": 4,
+   "solo": 1,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Irv Charles",
+   "pos": "",
+   "games": 4,
+   "tackles": 4,
+   "solo": 2,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "George Holani",
+   "pos": "",
+   "games": 3,
+   "tackles": 3,
+   "solo": 3,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Brandon Pili",
+   "pos": "",
+   "games": 3,
+   "tackles": 3,
+   "solo": 0,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Julian Neal",
+   "pos": "",
+   "games": 2,
+   "tackles": 2,
+   "solo": 2,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Velus Jones Jr.",
+   "pos": "",
+   "games": 1,
+   "tackles": 2,
+   "solo": 1,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Charles Cross",
+   "pos": "",
+   "games": 2,
+   "tackles": 2,
+   "solo": 2,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Montorie Foster Jr.",
+   "pos": "",
+   "games": 1,
+   "tackles": 1,
+   "solo": 1,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Emanuel Wilson",
+   "pos": "",
+   "games": 1,
+   "tackles": 1,
+   "solo": 1,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Jaxon Smith-Njigba",
+   "pos": "",
+   "games": 1,
+   "tackles": 1,
+   "solo": 1,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Elijah Arroyo",
+   "pos": "",
+   "games": 1,
+   "tackles": 1,
+   "solo": 1,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Trevon Diggs",
+   "pos": "",
+   "games": 1,
+   "tackles": 1,
+   "solo": 1,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Tory Horton",
+   "pos": "",
+   "games": 1,
+   "tackles": 1,
+   "solo": 1,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Jimmy Ciarlo",
+   "pos": "",
+   "games": 1,
+   "tackles": 1,
+   "solo": 0,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  },
+  {
+   "name": "Abraham Lucas",
+   "pos": "",
+   "games": 1,
+   "tackles": 1,
+   "solo": 1,
+   "sacks": 0.0,
+   "tfl": 0,
+   "pd": 0,
+   "qbh": 0,
+   "int": 0
+  }
+ ]
+}
